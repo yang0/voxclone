@@ -1,0 +1,14 @@
+[project]
+name = "voxclone"
+version = "1.0.0"
+description = "基于 VoxCPM2 的音频克隆配音 CLI 工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "voxcpm>=2.0.0",
+    "soundfile>=0.12.0",
+]
+
+[tool.uv]
+python-preference = "only-managed"

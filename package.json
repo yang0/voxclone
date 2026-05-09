@@ -1,0 +1,40 @@
+{
+  "name": "voxclone",
+  "version": "1.0.0",
+  "description": "基于 VoxCPM2 的音频克隆配音 CLI 工具。输入已按字幕切分的原音频片段和字幕文件，批量输出配音音频。",
+  "type": "module",
+  "main": "src/engine.js",
+  "bin": {
+    "voxclone": "bin/voxclone.js"
+  },
+  "scripts": {
+    "start": "node bin/voxclone.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "tts",
+    "voice-clone",
+    "voxcpm",
+    "voxcpm2",
+    "subtitle",
+    "dubbing",
+    "srt",
+    "audio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "python/",
+    "README.md"
+  ]
+}
